@@ -1,0 +1,31 @@
+/* src/components/Footer.css */
+.footer-container {
+  background-color: var(--color-dark);
+  color: var(--color-red-light);
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+.footer-content {
+  text-align: center;
+}
+
+.footer-social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  color: var(--color-red-light);
+  transition: color 0.3s ease;
+  font-size: 1.5rem; /* Para os emojis */
+}
+
+.footer-link:hover {
+  color: var(--color-red);
+}
+
+.footer-text {
+  font-size: 0.875rem;
+}

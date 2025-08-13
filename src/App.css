@@ -1,38 +1,111 @@
-.App {
+/* src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
+
+:root {
+  --color-dark: #1a1a1a;
+  --color-darker: #0d0d0d;
+  --color-red: #ff0000;
+  --color-red-dark: #9a0007;
+  --color-red-light: #ff4d4d;
+  --color-white: #f0f0f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans', sans-serif;
+  background-color: var(--color-darker);
+  color: var(--color-white);
+}
+
+.font-creepy {
+  font-family: 'Creepster', cursive;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-red-dark);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-red);
+}
+
+.header-btn {
+  background: none;
+  border: none;
+  color: var(--color-red);
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.header-btn:hover {
+  color: var(--color-red-light);
+}
+
+.main-content {
+  margin-top: 80px; /* Ajusta para a altura do cabeçalho fixo */
+  padding-bottom: 2rem;
+}
+
+.home-hero-section {
   text-align: center;
+  padding: 4rem 1rem;
+  background-color: #222;
+  border-bottom: 2px solid var(--color-red);
+  margin-bottom: 2rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.home-hero-title {
+  font-size: 3rem;
+  color: var(--color-red-light);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.home-hero-subtitle {
+  font-size: 1.5rem;
+  color: var(--color-white);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media (max-width: 640px) {
+  .header-nav-text {
+    display: none;
   }
 }
